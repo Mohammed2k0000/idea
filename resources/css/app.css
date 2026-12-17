@@ -1,11 +1,42 @@
 @import 'tailwindcss';
+@import './components/btn.css' layer(components);
+@import './components/form.css' layer(components);
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 @source '../**/*.blade.php';
 @source '../**/*.js';
 
+
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-background: #0f1117;
+    --color-card: #16181f;
+    --color-border: #1e2130;
+
+    --color-foreground: #e8eaf0;
+    --color-muted-foreground: #6b7280;
+
+    /* Status - Open */
+    --color-status-open-bg:   #052e1c;
+    --color-status-open-text: #34d399;
+    --color-status-open-ring: #065f46;
+    --color-status-open-dot:  #10b981;
+
+    /* Status - In Progress */
+    --color-status-progress-bg:   #2d1f02;
+    --color-status-progress-text: #fbbf24;
+    --color-status-progress-ring: #78350f;
+    --color-status-progress-dot:  #f59e0b;
+
+    /* Status - Closed */
+    --color-status-closed-bg:   #2d0a0a;
+    --color-status-closed-text: #f87171;
+    --color-status-closed-ring: #7f1d1d;
+    --color-status-closed-dot:  #ef4444;
+
+    /* Status - Default */
+    --color-status-default-bg:   #1a1d27;
+    --color-status-default-text: #94a3b8;
+    --color-status-default-ring: #334155;
+    --color-status-default-dot:  #64748b;
 }
